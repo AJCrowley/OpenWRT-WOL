@@ -28,3 +28,5 @@ Then simple attach your webhook to your routers IP like so: ```http://router:505
 
 To use iPhone shortcuts to wake your computer, create a shortcut that uses SSH to log into your router, then call ```curl http://localhost:5050/wol?mac=ff:ff:ff:ff:ff```
 This will allow you to use Siri to call the shortcut with a command like, "Siri, boot PC", or however you name the shortcut.
+
+If you have appreciated this, or any of the free software that I have written and continue to write, please consider [buying me a coffee](https://buymeacoffee.com/ajcrowley)☕. It's never expected, and always appreciated.
